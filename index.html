@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lily Point-Lines — Sanctuary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <div class="hud">
+    <button class="hud-toggle" id="hudToggle" type="button">Controls</button>
+    <div class="panel" id="panel">
+      <div class="section-label">Camera Presets</div>
+      <div class="presets" id="presets">
+        <button class="btn active" data-preset="overview" type="button">Overview</button>
+        <button class="btn" data-preset="stamens" type="button">Stamens</button>
+        <button class="btn" data-preset="wilt" type="button">Wilted</button>
+        <button class="btn" data-preset="butterflies" type="button">Butterflies</button>
+      </div>
+
+      <div class="toggles">
+        <button class="btn active" id="btnHair" type="button">Hair</button>
+        <button class="btn active" id="btnConn" type="button">Connections</button>
+        <button class="btn active" id="btnButterflies" type="button">Butterflies</button>
+        <button class="btn active" id="btnExtra" type="button">Extra Blooms</button>
+        <button class="btn active" id="btnPollen" type="button">Pollen</button>
+        <button class="btn" id="btnTour" type="button">Tour Mode</button>
+      </div>
+
+      <div class="row">
+        <label for="rngFlow">Flow Speed</label>
+        <input id="rngFlow" type="range" min="0" max="2.5" step="0.05" value="1">
+      </div>
+      <div class="row">
+        <label for="rngSize">Point Size</label>
+        <input id="rngSize" type="range" min="0.5" max="2.0" step="0.05" value="1">
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="btnPause" type="button">Pause</button>
+        <button class="btn" id="btnReset" type="button">Reset</button>
+        <button class="btn" id="btnShot" type="button">PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hint" id="hint">Drag to orbit · Scroll to zoom · Double-click to reset · Space to pause</div>
+
+  <script type="module" src="./scene.js"></script>
+</body>
+</html>
